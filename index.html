@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remote Desktop:WiFi Control PC — Android to Windows Host | Developer Rubel</title>
+  <meta name="description" content="View and control your Windows 10/11 desktop, mouse, keyboard, clipboard, and files from your Android phone over local Wi-Fi. Download WiFiPCRemote.Host.exe for Windows." />
+  <link rel="icon" type="image/png" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/app-icon.png" alt="Remote Desktop:WiFi Control PC icon" />
+        <div class="brand-title">
+          <span class="brand-name">Remote Desktop:WiFi Control PC</span>
+          <span class="brand-sub">RubelTech Studio</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#how-to-connect">How to Connect</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#download">Windows Host</a>
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Dark/Light Theme">☀</button>
+        <a href="#download" class="btn btn-primary btn-sm">Download Host .exe</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span class="dot-live"></span>
+            <span>Local Wi-Fi • TLS 1.3 + Cert Pinning • No Cloud Needed</span>
+          </div>
+          <h1>
+            Control Your <span class="gradient-text">Windows PC</span> Directly From Android
+          </h1>
+          <p class="hero-desc">
+            A genuine remote desktop experience over your local Wi-Fi network. Stream your real Windows 10/11 desktop, control mouse and keyboard with touch or trackpad, switch monitors, sync clipboard, and transfer files securely.
+          </p>
+
+          <div class="hero-cta">
+            <a href="./downloads/WiFiPCRemote.Host.exe" download="WiFiPCRemote.Host.exe" class="btn btn-primary">
+              ⬇ Download WiFiPCRemote.Host.exe
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.remotedesktop.wificontrolpc" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Download App (Google Play) ↗
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>• Windows 10 / 11 (x64)</span>
+            <span>• Android 8.0+ (<code class="mono">com.remotedesktop.wificontrolpc</code>)</span>
+            <span>• No Mandatory Account</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Windows Host overview">
+          <div class="panel-header">
+            <span class="mono" style="font-weight:600;">WiFiPCRemote.Host.exe</span>
+            <span class="status-chip">● LAN Ready • Port 48730</span>
+          </div>
+          <div class="feature-banner">
+            <img src="./assets/feature-graphic.png" alt="Remote Desktop:WiFi Control PC feature graphic" />
+          </div>
+          <div class="mini-stats">
+            <div class="mini-stat">
+              <div class="mini-stat-label">Pairing</div>
+              <div class="mini-stat-val">QR / PIN / ID</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-label">Transport</div>
+              <div class="mini-stat-val">WSS TLS 1.3</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-label">Host Size</div>
+              <div class="mini-stat-val">897 KB .exe</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- How to Connect Guide -->
+    <section id="how-to-connect" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Quick Setup • 4 Easy Steps</div>
+          <h2>How to Connect Your Phone to PC</h2>
+          <p>Get started in under a minute over your local Wi-Fi—no account or cloud server needed.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="card-icon">1</div>
+            <h3>Run Windows Host</h3>
+            <p>Download and launch <code class="mono">WiFiPCRemote.Host.exe</code> on Windows 10/11 (requires .NET 10 Desktop Runtime) and allow Private/Wi-Fi Firewall access.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">2</div>
+            <h3>Join Same Wi-Fi</h3>
+            <p>Connect your Android phone and Windows PC to the same local Wi-Fi router or mobile hotspot (avoid guest client-isolation).</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">3</div>
+            <h3>Scan QR or Enter ID</h3>
+            <p>Tap <strong>Scan QR</strong>, enter the 7-digit <strong>Connect ID</strong> or local IP, enter the 6-digit PIN if asked, and click <strong>Approve</strong> on your PC.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">4</div>
+            <h3>Control Your Desktop</h3>
+            <p>Use <strong>Screen</strong> for live touch desktop control, <strong>Trackpad</strong> for 120Hz mouse &amp; scroll, or transfer files and sync clipboard securely.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Complete Feature Set</div>
+          <h2>Everything You Need for Local Remote Desktop</h2>
+          <p>Built from the ground up with Java MVVM on Android and .NET 10 WPF on Windows—no fake previews, no cloud relay.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="card-icon">🖥</div>
+            <h3>Live Desktop Viewer</h3>
+            <p>Real-time Windows screen streaming in portrait or landscape with pinch-to-zoom, pan, fit-to-screen, 1:1 actual size, and adaptive quality/FPS.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">👆</div>
+            <h3>Touch &amp; Smooth Trackpad</h3>
+            <p>Tap, double-tap, long-press right-click, drag, and two-finger scroll—or switch to Trackpad Mode with 120Hz cursor smoothing, edge scroll strip, and live sensitivity slider.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">⌨</div>
+            <h3>Full Remote Keyboard</h3>
+            <p>Soft-keyboard text input, Backspace/Enter handling, modifier keys, and one-tap shortcuts (<code class="mono">Ctrl+C/V/X/Z/A</code>, <code class="mono">Alt+Tab</code>, <code class="mono">Win+D</code>, <code class="mono">Ctrl+Shift+Esc</code>).</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">📡</div>
+            <h3>QR, Connect ID &amp; mDNS</h3>
+            <p>Automatic Wi-Fi PC discovery via mDNS, 7-digit Connect ID, single-use 120s QR pairing token, temporary 6-digit PIN, or manual IP fallback.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🖵</div>
+            <h3>Multi-Monitor Switching</h3>
+            <p>Automatically detects all connected Windows displays with independent resolutions and DPI scaling, letting you switch monitors live.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">📁</div>
+            <h3>Two-Way File Transfer</h3>
+            <p>Send and receive single or multiple files between Android and Windows with progress tracking, pause/resume/cancel, and explicit receive approval.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📋</div>
+            <h3>Opt-In Clipboard Sync</h3>
+            <p>Copy and paste text between phone and PC on demand. Clipboard data is never collected silently in the background.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon emerald">⚡</div>
+            <h3>Media &amp; Power Controls</h3>
+            <p>Control PC volume, mute, media playback, presentation mode, or lock, sleep, restart, and shut down Windows with confirmation dialogs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Unified Experience</div>
+          <h2>Designed for Clarity on Phone &amp; PC</h2>
+          <p>Shared Deep Slate, Electric Cyan, and Emerald Green interface with Dark &amp; Light theme support.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <div class="shot-card">
+            <img src="./assets/screenshot_1_dashboard.png" alt="Home Dashboard and Partner ID Connect" />
+            <span>Home Dashboard &amp; Connect ID</span>
+          </div>
+          <div class="shot-card">
+            <img src="./assets/screenshot_2_viewer.png" alt="Local Wi-Fi Discovery, QR and Manual IP" />
+            <span>Wi-Fi Discovery, QR &amp; Manual IP</span>
+          </div>
+          <div class="shot-card">
+            <img src="./assets/screenshot_3_trackpad_keys.png" alt="Smooth Trackpad, Scroll Strip and Keyboard" />
+            <span>Trackpad, Scroll &amp; Keyboard</span>
+          </div>
+          <div class="shot-card">
+            <img src="./assets/screenshot_4_files_monitors.png" alt="Media, Volume and Presentation Deck" />
+            <span>Media, Volume &amp; Presentation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Windows Host Downloader -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="download-box">
+          <div>
+            <div class="section-kicker">Windows Host Setup</div>
+            <h2 style="margin:0 0 12px;font-size:clamp(1.6rem,3vw,2.2rem);">Download WiFiPCRemote.Host.exe</h2>
+            <p style="color:var(--text-secondary);margin:0 0 20px;">
+              Run the official Windows Host on your Windows 10 or Windows 11 (x64) PC so your Android phone can discover, pair, and control your desktop over local Wi-Fi.
+            </p>
+
+            <div class="hero-cta" style="margin-bottom:14px;">
+              <a href="./downloads/WiFiPCRemote.Host.exe" download="WiFiPCRemote.Host.exe" class="btn btn-primary">
+                ⬇ Download WiFiPCRemote.Host.exe (897 KB)
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.remotedesktop.wificontrolpc" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Download App (Google Play) ↗
+              </a>
+              <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                .NET 10 Desktop Runtime ↗
+              </a>
+            </div>
+
+            <div class="checksum-row">
+              <span class="mono checksum-text" title="SHA-256 Checksum">SHA-256: <strong id="hostChecksum">F7421F18A5987FD9CD047ADBB6EF8DA6312773E5784378A5F2A6760BD3208AB5</strong></span>
+              <button id="copyChecksumBtn" type="button" class="copy-btn">Copy</button>
+            </div>
+
+            <p style="font-size:0.84rem;color:var(--text-muted);margin:0;">
+              Requires Windows 10/11 (x64) with <strong>.NET 10 Desktop Runtime</strong> and local-network access on port <code class="mono">48730</code> (TCP/TLS) &amp; <code class="mono">48731</code> (UDP discovery).
+            </p>
+          </div>
+
+          <div class="steps-list">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <div>
+                <strong>Launch WiFiPCRemote.Host.exe</strong>
+                <span>Allow local Private/Wi-Fi network access if Windows Defender Firewall prompts on first run.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <div>
+                <strong>Connect to the Same Wi-Fi</strong>
+                <span>Ensure your Android phone and Windows PC share the same local Wi-Fi / LAN network.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <div>
+                <strong>Scan QR or Enter Connect ID + PIN</strong>
+                <span>Approve the pairing request on your Windows PC to establish a certificate-pinned TLS session.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section id="security" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Zero-Trust Local Wi-Fi</div>
+          <h2>Security Built Into Every Layer</h2>
+          <p>Local Wi-Fi networks are treated as untrusted—every session is encrypted, pinned, and explicitly approved.</p>
+        </div>
+
+        <div class="security-grid">
+          <div class="card">
+            <h3>TLS 1.3 + Cert Pinning</h3>
+            <p>All screen frames, mouse/keyboard events, clipboard, and files run over <code class="mono">wss://</code> with ECDSA P-256 certificates protected by Windows DPAPI and pinned by SHA-256 on Android.</p>
+          </div>
+          <div class="card">
+            <h3>Short-Lived QR &amp; PIN</h3>
+            <p>6-digit pairing PINs and single-use QR tokens automatically expire after 120 seconds. Every new device requires explicit approval on the Windows Host UI.</p>
+          </div>
+          <div class="card">
+            <h3>Replay &amp; Input Protection</h3>
+            <p>Trusted sessions authenticate via <code class="mono">HMAC-SHA256</code> with nonce/timestamp checks, 5-attempt rate limiting, AndroidKeyStore AES-256-GCM secrets, and automatic key release on disconnect.</p>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          <strong>Windows Security Boundary Notice:</strong> Standard user-mode desktop capture and <code class="mono">SendInput</code> cannot view or control Windows UAC elevation prompts or the Windows lock/sign-in screen. The app notifies you clearly whenever a protected desktop is active rather than bypassing Windows security.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Remote Desktop:WiFi Control PC</strong> • Built by <strong>Developer Rubel</strong> • <span class="mono">com.remotedesktop.wificontrolpc</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#download">Windows Host</a>
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

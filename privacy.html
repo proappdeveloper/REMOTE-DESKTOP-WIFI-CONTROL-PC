@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Remote Desktop:WiFi Control PC | Developer Rubel</title>
+  <meta name="description" content="Privacy Policy for Remote Desktop:WiFi Control PC (com.easy_way_forever.wifipcremote) and Windows Host by Developer Rubel." />
+  <link rel="icon" type="image/png" href="./assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/app-icon.png" alt="Remote Desktop:WiFi Control PC icon" />
+        <div class="brand-title">
+          <span class="brand-name">Remote Desktop:WiFi Control PC</span>
+          <span class="brand-sub">Developer Rubel</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html#features">Features</a>
+        <a href="./index.html#screenshots">Screenshots</a>
+        <a href="./index.html#download">Windows Host</a>
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" title="Toggle Dark/Light Theme">☀</button>
+        <a href="./index.html#download" class="btn btn-primary btn-sm">Download Host .exe</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal-wrap">
+    <div class="container">
+      <article class="legal-card">
+        <div class="section-kicker">Legal &amp; Data Safety</div>
+        <h1>Privacy Policy</h1>
+        <p style="color:var(--text-muted);margin-bottom:24px;">
+          <strong>Effective Date:</strong> December 10, 2026 &bull;
+          <strong>Application:</strong> Remote Desktop:WiFi Control PC (<code class="mono">com.remotedesktop.wificontrolpc</code>) &bull;
+          <strong>Developer:</strong> Developer Rubel
+        </p>
+
+        <p>
+          <strong>Remote Desktop:WiFi Control PC</strong> and its companion desktop application <strong>WiFiPCRemote.Host</strong> are built by <strong>Developer Rubel</strong> with a local-first, privacy-by-design architecture. This Privacy Policy explains how data is handled when you use our Android app and Windows Host software.
+        </p>
+
+        <h2>1. No Account &amp; No Cloud Relay</h2>
+        <ul>
+          <li><strong>No mandatory sign-up:</strong> You do not need to create an account, provide an email address, or sign in to use Remote Desktop:WiFi Control PC.</li>
+          <li><strong>Local Wi-Fi / LAN only:</strong> Screen frames, mouse/keyboard input events, opt-in clipboard text, and transferred files travel directly between your Android device and your approved Windows PC over your local Wi-Fi network. We do not operate a cloud relay server or store your remote sessions on external servers.</li>
+        </ul>
+
+        <h2>2. Data Processed Locally on Your Devices</h2>
+        <ul>
+          <li><strong>Trusted Pairing &amp; Connection History:</strong> The Android app stores paired PC names, local IP addresses/ports, SHA-256 certificate fingerprints, and encrypted device secrets locally in an on-device Room database and <code class="mono">AndroidKeyStore</code> (AES-256-GCM). The Windows Host protects its TLS private key using Windows DPAPI.</li>
+          <li><strong>Screen Capture &amp; Input:</strong> Windows screen images are streamed only while an authenticated session is active and you have approved the connection on the Windows Host. You can stop remote access at any time from either device.</li>
+          <li><strong>Clipboard Synchronization (Explicit Consent):</strong> Clipboard text is only read or sent when you explicitly tap clipboard sync actions. The app never silently collects your clipboard in the background.</li>
+          <li><strong>File Transfer:</strong> Only files you explicitly select are transferred, and incoming files require explicit user acceptance and are saved into safe download directories.</li>
+        </ul>
+
+        <h2>3. Android App Permissions</h2>
+        <ul>
+          <li><strong>Wi-Fi / Network State &amp; Internet:</strong> Used solely to discover and connect to your Windows Host on the local Wi-Fi network (and to display optional banner ads on the home dashboard if internet is available).</li>
+          <li><strong>Camera:</strong> Used only when you tap <em>Scan QR</em> to scan the single-use pairing QR code shown on your Windows Host. Camera frames are never saved or uploaded.</li>
+          <li><strong>Foreground Service:</strong> Keeps your active remote desktop session stable while switching screens or briefly backgrounding the app, with a visible system notification.</li>
+          <li><strong>Storage / File Picker:</strong> Used only when you explicitly choose files to send to your PC or save incoming files.</li>
+        </ul>
+
+        <h2>4. Encryption &amp; Security</h2>
+        <p>
+          All communication between Android and Windows Host is encrypted in transit using TLS 1.2/1.3 (<code class="mono">wss://</code>) with SHA-256 certificate fingerprint pinning, 120-second single-use QR/PIN pairing, HMAC-SHA256 replay protection, and automatic rate limiting.
+        </p>
+
+        <h2>5. Advertising (Google AdMob — Free Tier)</h2>
+        <p>
+          The free version of the Android app may display non-intrusive banner advertisements via Google Mobile Ads (AdMob) on the <strong>Home Dashboard only</strong>. Advertisements are <strong>never</strong> displayed over the live remote desktop viewer or during active control sessions. When AdMob is active and internet is available, Google Mobile Ads may process device advertising IDs, app-set IDs, and coarse diagnostics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:var(--cyan-light);text-decoration:underline;">Google's Privacy Policy</a>.
+        </p>
+
+        <h2>6. Data Retention &amp; Deletion</h2>
+        <p>
+          Because we do not store user accounts or session data on our servers, you have full control over your local data. You can revoke or forget any trusted device inside the app or Windows Host at any time, or uninstall the app to remove all local pairing records.
+        </p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          This application is a general utility tool and is not directed to children under the age of 13. We do not knowingly collect personal information from children.
+        </p>
+
+        <h2>8. Changes &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy from time to time; any updates will be posted on this page with an updated effective date. For privacy questions, support, or security reports, please contact <strong>RubelTech Studio</strong> at <a href="mailto:aideveloperrubel@gmail.com" style="color:var(--cyan-light);text-decoration:underline;">aideveloperrubel@gmail.com</a> or visit <a href="https://rubeltech-studio.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan-light);text-decoration:underline;">https://rubeltech-studio.vercel.app/</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Remote Desktop:WiFi Control PC</strong> &bull; Built by <strong>Developer Rubel</strong>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#features">Features</a>
+        <a href="./about.html">About</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
